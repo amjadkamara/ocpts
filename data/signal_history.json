@@ -1,0 +1,272 @@
+[
+  {
+    "timestamp": "2026-01-15T00:15:34.438837",
+    "conviction": 8,
+    "action": "LONG SETUP",
+    "bias": "BULLISH",
+    "eth_flow": -1536.41,
+    "stablecoin_inflow": 2406982.27,
+    "funding_rate": 0.000107,
+    "oi_change": 6.585643803288682
+  },
+  {
+    "timestamp": "2026-01-23T05:24:47.067816",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 52.83,
+    "stablecoin_inflow": 886279.07,
+    "funding_rate": 0.001836,
+    "oi_change": -1.8897730091115923
+  },
+  {
+    "timestamp": "2026-01-28T04:47:57.052200",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 727.55,
+    "stablecoin_inflow": 6849826.9,
+    "funding_rate": 0.005028,
+    "oi_change": -1.8748035786707515
+  },
+  {
+    "timestamp": "2026-01-28T04:56:47.271924",
+    "conviction": 3,
+    "action": "MONITOR",
+    "bias": "CAUTIOUSLY BULLISH",
+    "eth_flow": 466.2,
+    "stablecoin_inflow": 32103279.18,
+    "funding_rate": 0.005028,
+    "oi_change": -1.8563216204834434
+  },
+  {
+    "timestamp": "2026-01-31T02:43:35.369266",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 920.97,
+    "stablecoin_inflow": 9801634.77,
+    "funding_rate": 0.009172,
+    "oi_change": -4.8303123798111764
+  },
+  {
+    "timestamp": "2026-02-01T10:13:08.408633",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": -151.71,
+    "stablecoin_inflow": 233706.71,
+    "funding_rate": 0.00392,
+    "oi_change": 18.438838709112737
+  },
+  {
+    "timestamp": "2026-02-01T13:43:35.170894",
+    "conviction": 3,
+    "action": "MONITOR",
+    "bias": "CAUTIOUSLY BULLISH",
+    "eth_flow": -9.13,
+    "stablecoin_inflow": 1349357.46,
+    "funding_rate": 0.00392,
+    "oi_change": 21.31079664106239
+  },
+  {
+    "timestamp": "2026-02-04T18:12:25.110866",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 3419.35,
+    "stablecoin_inflow": 1474727.68,
+    "funding_rate": 0.01,
+    "oi_change": 0.9152414720694162
+  },
+  {
+    "timestamp": "2026-02-10T22:02:15.614970",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": -6493.53,
+    "stablecoin_inflow": 0.0,
+    "funding_rate": 4.9e-05,
+    "oi_change": 11.07123750876469
+  },
+  {
+    "timestamp": "2026-02-11T18:30:22.970574",
+    "conviction": 8,
+    "action": "LONG SETUP",
+    "bias": "BULLISH",
+    "eth_flow": -6287.84,
+    "stablecoin_inflow": 1773702.14,
+    "funding_rate": 0.005562,
+    "oi_change": -0.769802579849191
+  },
+  {
+    "timestamp": "2026-02-14T20:21:26.372266",
+    "conviction": 3,
+    "action": "MONITOR",
+    "bias": "CAUTIOUSLY BULLISH",
+    "eth_flow": 0,
+    "stablecoin_inflow": 3970786.22,
+    "funding_rate": 0.0066630000000000005,
+    "oi_change": 0.16247798713844908
+  },
+  {
+    "timestamp": "2026-02-14T20:24:51.890855",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": -100.63,
+    "stablecoin_inflow": 0.0,
+    "funding_rate": 0.0066630000000000005,
+    "oi_change": 0.16247798713844908
+  },
+  {
+    "timestamp": "2026-02-14T20:28:49.414654",
+    "conviction": 3,
+    "action": "MONITOR",
+    "bias": "CAUTIOUSLY BULLISH",
+    "eth_flow": -253.72,
+    "stablecoin_inflow": 2854708.34,
+    "funding_rate": 0.0066630000000000005,
+    "oi_change": 0.18950339012533873
+  },
+  {
+    "timestamp": "2026-02-15T01:40:26.043479",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 240280.69,
+    "stablecoin_inflow": 2830899.96,
+    "funding_rate": 0.004704,
+    "oi_change": 0.06309504154253356
+  },
+  {
+    "timestamp": "2026-02-16T01:16:39.081675",
+    "conviction": 3,
+    "action": "MONITOR",
+    "bias": "CAUTIOUSLY BULLISH",
+    "eth_flow": -36.99,
+    "stablecoin_inflow": 2984081.05,
+    "funding_rate": 0.01,
+    "oi_change": -1.6739957176487268
+  },
+  {
+    "timestamp": "2026-02-17T13:54:46.250574",
+    "conviction": 3,
+    "action": "MONITOR",
+    "bias": "CAUTIOUSLY BULLISH",
+    "eth_flow": 14.47,
+    "stablecoin_inflow": 23370037.76,
+    "funding_rate": 0.000658,
+    "oi_change": -0.9454784738559988
+  },
+  {
+    "timestamp": "2026-03-01T18:31:42.707598",
+    "conviction": 8,
+    "action": "LONG SETUP",
+    "bias": "BULLISH",
+    "eth_flow": -779.66,
+    "stablecoin_inflow": 1181959.45,
+    "funding_rate": 0.009488,
+    "oi_change": -2.4693490060726853
+  },
+  {
+    "timestamp": "2026-03-05T23:58:07.581166",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 231.75,
+    "stablecoin_inflow": 384435.07,
+    "funding_rate": -0.008908,
+    "oi_change": 7.902689851959237
+  },
+  {
+    "timestamp": "2026-03-12T11:04:19.647368",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 1355.78,
+    "stablecoin_inflow": 14106362.64,
+    "funding_rate": -0.000183,
+    "oi_change": 0.9694526701041702
+  },
+  {
+    "timestamp": "2026-03-16T22:41:20.664332",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 599.38,
+    "stablecoin_inflow": 0.0,
+    "funding_rate": -0.012326,
+    "oi_change": -16.86607194649323
+  },
+  {
+    "timestamp": "2026-03-16T22:41:55.910797",
+    "conviction": 3,
+    "action": "MONITOR",
+    "bias": "CAUTIOUSLY BULLISH",
+    "eth_flow": 361.34,
+    "stablecoin_inflow": 3714321.88,
+    "funding_rate": -0.012326,
+    "oi_change": -16.86607194649323
+  },
+  {
+    "timestamp": "2026-03-17T12:22:16.237991",
+    "conviction": 8,
+    "action": "LONG SETUP",
+    "bias": "BULLISH",
+    "eth_flow": -855.92,
+    "stablecoin_inflow": 4351652.76,
+    "funding_rate": 0.002239,
+    "oi_change": -1.2097706574818348
+  },
+  {
+    "timestamp": "2026-03-18T19:21:36.366412",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 1657.79,
+    "stablecoin_inflow": 50921378.77,
+    "funding_rate": 0.00426,
+    "oi_change": 7.082844854016078
+  },
+  {
+    "timestamp": "2026-03-18T19:31:03.395587",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 716.1,
+    "stablecoin_inflow": 576889.05,
+    "funding_rate": 0.00426,
+    "oi_change": 6.9880016955739865
+  },
+  {
+    "timestamp": "2026-03-27T20:17:11.840071",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 440.4,
+    "stablecoin_inflow": 784499.65,
+    "funding_rate": -0.004379,
+    "oi_change": -1.692092419728109
+  },
+  {
+    "timestamp": "2026-04-02T21:15:36.549027",
+    "conviction": 3,
+    "action": "MONITOR",
+    "bias": "CAUTIOUSLY BULLISH",
+    "eth_flow": 226.63,
+    "stablecoin_inflow": 2131439.31,
+    "funding_rate": -0.0071860000000000005,
+    "oi_change": 6.273734686486854
+  },
+  {
+    "timestamp": "2026-04-11T09:36:59.439346",
+    "conviction": 0,
+    "action": "WAIT",
+    "bias": "NEUTRAL",
+    "eth_flow": 2287.61,
+    "stablecoin_inflow": 2321202.38,
+    "funding_rate": 0.0025570000000000002,
+    "oi_change": -3.776382001899363
+  }
+]

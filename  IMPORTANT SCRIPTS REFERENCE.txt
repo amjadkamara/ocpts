@@ -1,0 +1,69 @@
+IMPORTANT SCRIPTS REFERENCE
+List for quick access:
+🔍 SIGNAL TESTING
+bash# Test Signal #1: ETH Flow
+python -m signals.eth_flow
+
+# Test Signal #2: Stablecoin Flow
+python -m signals.stablecoin_flow
+
+# Test Signal #3: Derivatives Pressure
+python -m signals.derivatives_pressure
+
+# Test Binance Futures API
+python -m signals.binance_futures
+
+# Test Price Data Fetcher
+python -m signals.price_data
+⚙️ SYSTEM OPERATIONS
+bash# Check configuration
+python config.py
+
+# Test Discord alerts
+python alerts.py
+
+# Run complete analysis (all 3 signals + decision)
+python main.py
+
+# Run single check (monitoring mode, one-time)
+python monitor.py --once
+
+# Start continuous monitoring (runs every hour)
+python monitor.py
+📊 DATA INSPECTION
+bash# View signal history
+cat data/signal_history.json
+
+# View system logs
+cat logs/ocpts.log
+
+# View last 20 log entries (Windows)
+Get-Content logs/ocpts.log -Tail 20
+🧪 FUTURE (After Backtest Built)
+bash# Run backtest on historical signals
+python backtest.py
+
+# Generate performance report
+python backtest.py --report
+
+# Backtest specific date range
+python backtest.py --start 2026-01-01 --end 2026-01-23
+
+
+
+# HOW TO SEE SIGNAL COUNT
+The monitor result you showed doesn't display the count - you need to check manually.
+
+🔍 CHECK SIGNAL HISTORY
+Method 1: View Raw File
+bashcat data/signal_history.json
+Count the entries manually (each { } block = 1 signal)
+
+Method 2: Quick Count Command (Recommended)
+Windows PowerShell:
+powershellpython -c "import json; data=json.load(open('data/signal_history.json')); hc=[s for s in data if s['conviction']>=7]; print(f'Total: {len(data)} | High-conviction: {len(hc)}/10')"
+```
+
+**Output will show:**
+```
+Total: 3 | High-conviction: 1/10
